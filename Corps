@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tombovelo Antonio - Chef de Brigade Topo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        header {
+            text-align: center;
+            padding: 20px;
+            background-color: #007BFF;
+            color: white;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        .contact, .skills, .experience, .projects, .references {
+            margin-bottom: 20px;
+        }
+        .photo {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .photo img {
+            max-width: 150px;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TOMBOVELO ANTONIO</h1>
+    <h2>Chef de Brigade Topo</h2>
+</header>
+
+<div class="container">
+    <div class="contact">
+        <h3>Coordonnées</h3>
+        <p>Téléphone : 038 83 652 99</p>
+        <p>Email : <a href="mailto:tomboveloantonio27@gmail.com">tomboveloantonio27@gmail.com</a></p>
+        <div class="photo">
+            <img src="photo_pro.jpg" alt="Photo professionnelle">
+        </div>
+    </div>
+
+    <div class="presentation">
+        <h3>Présentation</h3>
+        <p>Chef de brigade topo expérimenté, spécialisé dans la gestion de projets de topographie sur le terrain. Maîtrise des instruments de mesure et des logiciels de cartographie, avec un excellent sens de l’organisation et de solides compétences en leadership.</p>
+    </div>
+
+    <div class="skills">
+        <h3>Compétences</h3>
+        <h4>Techniques</h4>
+        <ul>
+            <li>Utilisation d’instruments de mesure topographique (station totale, niveaux, GPS)</li>
+            <li>Maîtrise des logiciels de conception routière (AutoCAD, Covadis)</li>
+            <li>Réalisation de relevés topographiques précis</li>
+        </ul>
+        <h4>Interpersonnelles</h4>
+        <ul>
+            <li>Leadership et gestion d’équipe</li>
+            <li>Communication efficace avec les parties prenantes</li>
+            <li>Résolution de problèmes sur le terrain</li>
+        </ul>
+    </div>
+
+    <div class="experience">
+        <h3>Expérience professionnelle</h3>
+        <p><strong>Chef de Brigade Topo — Chantier RN6 (Ambilobe, Diego)</strong><br>
+        Mars 2025 – Mars 2026 (temps forts du projet)</p>
+        <h4>Responsabilités :</h4>
+        <ul>
+            <li>Supervision d’une équipe de topographes sur le chantier</li>
+            <li>Planification et exécution des relevés topographiques pour le projet RN6</li>
+            <li>Coordination avec les ingénieurs et les autres corps de métiers pour l’intégration des données</li>
+            <li>Formation des nouveaux membres de l’équipe (techniques topo et utilisation des équipements)</li>
+        </ul>
+    </div>
+
+    <div class="projects">
+        <h3>Projets réalisés</h3>
+        <p><strong>Projet RN6 — Ambilobe</strong></p>
+        <p>Description : Réalisation de relevés topographiques pour le projet d’amélioration de la route RN6. Gestion de l’équipe terrain, garantie de la précision des données collectées et respect des délais.</p>
+    </div>
+
+    <div class="references">
+        <h3>Références</h3>
+        <p><strong>Mme Aina — Chef de service Topographie RN6</strong><br>
+        Téléphone : +261 34 05 411 65</p>
+    </div>
+</div>
+
+</body>
+</html>
